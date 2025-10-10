@@ -29,4 +29,4 @@ Approximate round trip times in milli-seconds:
   
   #Shows how fast is your connection
 
-If you get "Request timed out." it means that your connection is very bad.
+If you get "Request timed out." it means that the packets that you send, they got lost in other words your connection is very bad.
